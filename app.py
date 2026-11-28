@@ -14,19 +14,19 @@ import streamlit as st
 from google import genai
 
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
-TEN_CONG_TY = "StrideFit"
-TEN_BOT = "Stridey"
+TEN_CONG_TY = "Vinamilk"
+TEN_BOT = "Vinabee"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Chào bạn, mình là Stridey, trợ lý AI của StrideFit. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
+LOI_CHAO = "Chào bố/mẹ và bé! Mình là Vinabee, trợ lý kể chuyện AI và chăm sóc khách hàng của Vinamilk."
 CAU_HOI_GOI_Y = [
-    "Mình có bao lâu để trả hàng?",
-    "Phí giao hàng bao nhiêu?",
-    "Đổi size có mất phí không?",
+    "Mình quét mã QR trên hộp sữa mà bị lỗi không mở được truyện?",
+    "Bé nhà mình 5 tuổi, thích khủng long và khám phá, kể giúp mình một câu chuyện ngắn cho bé nhé",
+    "Truyện có các yếu tố không phù hợp với các bạn nhỏ không?",
 ]
-GOI_Y_O_NHAP = "Nhắn tin"
-HOTLINE = "1900 0000"
-MAU_CHU_DAO = "#0F6E5C"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
-LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
+GOI_Y_O_NHAP = "nhắn "
+HOTLINE = "1900 636 979"
+MAU_CHU_DAO = "#0000FF" "#FBF8F1" # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
+LOGO = "logo.png"  # được thiết kế theo dạng biểu tượng chữ (wordmark) tối giản với dòng chữ “Vinamilk” viết nét tay mạnh mẽ, phóng khoáng kèm cụm chữ “Est 1976” ở phía dưới
 # =====================================================================================
 
 MODEL_MAC_DINH = "gemini-4-hydrogen"  # model trong hướng dẫn nhanh của Google, có gói miễn phí
