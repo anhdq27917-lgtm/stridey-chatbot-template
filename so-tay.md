@@ -1,343 +1,327 @@
-# StrideFit — Sổ tay chính sách khách hàng
 
-## 1. Giới thiệu sổ tay
 
-Sổ tay này là nguồn thông tin chính thức duy nhất về cách StrideFit bán hàng, giao hàng, đổi trả và hoàn tiền. StrideFit là một nhà bán lẻ đồ thể thao mẫu (quần áo, giày và phụ kiện chạy bộ, tập gym, yoga, dã ngoại) với 12 cửa hàng và trang bán hàng trực tuyến stridefit.example.
+| VINAMILK \| DỰ ÁN BAO BÌ TƯƠNG TÁC THÔNG MINH Vinamilk StoryQR – Sổ tay chính sách & Trải nghiệm khách hàng Phiên bản 1.0  •  Hiệu lực từ 04/12/2026  •  Tài liệu chuẩn hóa vận hành & CSKH |
+| :---- |
 
-Sổ tay được viết cho hai người đọc cùng lúc: khách hàng, và **Stridey** — trợ lý AI của StrideFit, chỉ trả lời khách dựa trên những gì ghi trong sổ tay này. Vì vậy mỗi quy định chỉ nêu một lần, kèm con số, đơn vị và điều kiện ngay trong cùng một câu.
+ 
+
+**1\. Giới thiệu sổ tay**
+
+Sổ tay này là nguồn thông tin chính thức duy nhất quy định về cách Vinamilk vận hành dịch vụ trải nghiệm bao bì tương tác QR động, ứng dụng AI tạo sinh kể chuyện cổ tích cá nhân hóa, bán hàng trực tuyến, giao nhận, đổi trả và chăm sóc khách hàng cho dòng sản phẩm sữa dinh dưỡng trẻ em Vinamilk KidStory (gồm sữa tươi tiệt trùng hộp 110ml, 180ml và sữa chua uống men sống chai 85ml) phân phối tại hệ thống cửa hàng Giấc Mơ Sữa Việt và trang bán hàng trực tuyến new.vinamilk.com.vn.
+
+Sổ tay được viết cho hai đối tượng sử dụng cùng lúc: phụ huynh (khách hàng), và Vinabee \- trợ lý ảo chăm sóc khách hàng của Vinamilk, chỉ trả lời khách dựa trên những quy định ghi trong sổ tay này. Vì vậy, mỗi quy định chỉ nêu một lần, kèm con số, đơn vị và điều kiện ngay trong cùng một câu.
 
 | Mục | Chi tiết |
-| --- | --- |
-| Phiên bản | 2.1, hiệu lực từ 01/11/2026 |
-| Phạm vi áp dụng | Đơn mua tại stridefit.example, ứng dụng StrideFit và mọi cửa hàng StrideFit |
-| Đơn vị tiền | Đồng Việt Nam (đ), giá đã gồm VAT |
-| Bộ phận phụ trách | Phòng Trải nghiệm khách hàng, cx@stridefit.example |
-| Chu kỳ rà soát | 6 tháng một lần, hoặc khi có quy định thay đổi |
+| :---- | :---- |
+| **Phiên bản** | 1.0, hiệu lực từ 04/12/2026 |
+| **Phạm vi áp dụng** | Đơn mua tại new.vinamilk.com.vn, ứng dụng Vinamilk, hệ thống Giấc Mơ Sữa Việt và trải nghiệm quét mã StoryQR trên bao bì sản phẩm |
+| **Đơn vị tiền** | Đồng Việt Nam (đ), giá bán đã bao gồm thuế VAT |
+| **Bộ phận phụ trách** | Phòng Trải nghiệm Khách hàng & Đổi mới Số Vinamilk, cx-storyqr@vinamilk.example |
+| **Chu kỳ rà soát** | 6 tháng một lần, hoặc ngay khi cập nhật mô hình AI và quy định bảo vệ dữ liệu |
 
-> Đây là tài liệu mẫu phục vụ đào tạo. StrideFit, mức giá và thông tin liên hệ đều là giả định.
+ 
 
-## 2. Đặt hàng và thanh toán
+| Lưu ý tài liệu nghiên cứu: Đây là tài liệu chuẩn hóa phục vụ đề tài ứng dụng AI tạo sinh và bao bì QR động cho dòng sản phẩm mới của Vinamilk. Các thông số vận hành, mức giá và thông tin liên hệ được thiết lập theo chuẩn dịch vụ khách hàng của doanh nghiệp. |
+| :---- |
 
-Khách có thể đặt hàng trên website, ứng dụng hoặc tại cửa hàng, và được hủy đơn miễn phí cho đến khi đơn chuyển sang trạng thái Đã đóng gói.
+ 
 
-### 2.1 Kênh đặt hàng
+**2\. Đặt hàng, thanh toán và kích hoạt bao bì QR**
 
-| Kênh | Giờ hoạt động | Ghi chú |
-| --- | --- | --- |
-| Website stridefit.example | 24/7 | Đủ sản phẩm, đủ phương thức thanh toán |
-| Ứng dụng StrideFit (iOS, Android) | 24/7 | Ưu đãi riêng trên ứng dụng, theo dõi đơn |
-| Cửa hàng StrideFit (12 điểm) | 9:00 đến 21:30 hằng ngày | Thử đồ, nhận đơn đặt online, trả hàng trực tiếp |
-| Hotline 1900 0000 | 8:00 đến 21:00 hằng ngày | Đặt qua điện thoại, chỉ thanh toán khi nhận hàng |
+Khách hàng có thể đặt mua sản phẩm trực tuyến hoặc tại cửa hàng, được hủy đơn miễn phí trước khi đơn chuyển sang trạng thái Đã đóng gói, và quét mã QR động trên bao bì để tạo truyện cổ tích AI ngay sau khi nhận hàng.
 
-### 2.2 Phương thức thanh toán
+**2.1 Kênh đặt hàng và trải nghiệm StoryQR**
 
-| Phương thức | Online | Tại cửa hàng | Giới hạn |
-| --- | --- | --- | --- |
-| Thanh toán khi nhận hàng (COD) | Có | Không áp dụng | Đơn tối đa 5.000.000 đ |
-| Thẻ Visa, Mastercard, JCB | Có | Có | Không giới hạn |
-| Thẻ ATM nội địa (NAPAS) | Có | Có | Không giới hạn |
-| Ví điện tử: MoMo, ZaloPay, VNPay | Có | Có | Theo hạn mức của ví |
-| Chuyển khoản ngân hàng | Có | Không | Đơn được giữ 24 giờ chờ thanh toán |
-| Thẻ quà tặng StrideFit | Có | Có | Theo số dư thẻ |
+| Kênh | Giờ hoạt động | Ghi chú vận hành |
+| :---- | :---- | :---- |
+| **Website new.vinamilk.com.vn** | 24/7 | Đủ các dòng sản phẩm Vinamilk KidStory, đặt giao định kỳ hằng tuần/tháng |
+| **Ứng dụng Vinamilk (iOS, Android)** | 24/7 | Tích hợp trình quét StoryQR, lưu trữ tủ sách truyện AI của bé và đổi điểm thành viên |
+| **Cửa hàng Giấc Mơ Sữa Việt** | 7:30 đến 21:30 hằng ngày | Mua trực tiếp, nhận đơn đặt online và đổi trả sản phẩm tại quầy |
+| **Cổng quét web StoryQR** | 24/7 | Truy cập trực tiếp bằng camera điện thoại trên bao bì mà không bắt buộc cài ứng dụng |
+| **Hotline 1900 636 979** | 8:00 đến 21:00 hằng ngày | Tư vấn dinh dưỡng, hỗ trợ đặt hàng qua điện thoại và giải đáp lỗi quét mã QR |
 
-### 2.3 Trạng thái đơn hàng
+ 
 
-Mỗi đơn đi qua năm trạng thái: **Đã đặt**, **Đã xác nhận**, **Đã đóng gói**, **Đang giao**, **Đã giao**. Khách xem trạng thái trong ứng dụng, trên website ở mục Đơn hàng của tôi, và nhận SMS mỗi lần trạng thái thay đổi.
+**2.2 Phương thức thanh toán**
 
-### 2.4 Thay đổi hoặc hủy đơn
+| Phương thức | Online | Cửa hàng | Giới hạn & Điều kiện |
+| :---- | :---- | :---- | :---- |
+| **Thanh toán khi nhận hàng (COD)** | Có | Không áp dụng | Áp dụng cho đơn hàng tối đa 3.000.000 đ |
+| **Thẻ Visa, Mastercard, JCB** | Có | Có | Không giới hạn giá trị đơn |
+| **Thẻ ATM nội địa (NAPAS)** | Có | Có | Không giới hạn giá trị đơn |
+| **Ví điện tử: MoMo, ZaloPay, VNPay** | Có | Có | Theo hạn mức giao dịch của ví |
+| **Chuyển khoản ngân hàng (VietQR)** | Có | Có | Đơn hàng được giữ tối đa 24 giờ chờ thanh toán |
+| **Phiếu quà tặng điện tử Vinamilk** | Có | Có | Khấu trừ theo số dư trên mã quà tặng |
 
-- **Trước khi Đã đóng gói:** khách được hủy đơn hoặc đổi cỡ, màu, địa chỉ miễn phí trong mục Đơn hàng của tôi hoặc qua hotline.
-- **Sau khi Đã đóng gói:** đơn không thể thay đổi. Khách có thể từ chối nhận hàng hoặc trả hàng theo mục 4.
-- **Đơn đã thanh toán trước bị hủy** được hoàn về phương thức thanh toán ban đầu trong 5 đến 7 ngày làm việc.
-- **Đơn chuyển khoản chưa thanh toán** tự động hủy sau 24 giờ.
+ 
 
-## 3. Vận chuyển và giao hàng
+**2.3 Trạng thái đơn hàng**
 
-Giao hàng tiêu chuẩn miễn phí cho đơn từ 800.000 đ trở lên; đơn dưới mức này tính phí 30.000 đ.
+Mỗi đơn hàng trực tuyến đi qua năm trạng thái: Đã đặt, Đã xác nhận, Đã đóng gói, Đang giao, Đã giao. Khách hàng theo dõi tiến độ trong mục Đơn hàng của tôi trên ứng dụng/website và nhận thông báo tự động mỗi khi trạng thái thay đổi.
 
-### 3.1 Hình thức, phí và thời gian giao
+**2.4 Thay đổi hoặc hủy đơn**
 
-| Hình thức | Phí | Hà Nội và TP. Hồ Chí Minh | Tỉnh thành khác |
-| --- | --- | --- | --- |
-| Tiêu chuẩn | 30.000 đ, miễn phí từ 800.000 đ | 1 đến 2 ngày làm việc | 3 đến 5 ngày làm việc |
-| Nhanh | 55.000 đ | Ngày làm việc kế tiếp | 2 đến 3 ngày làm việc |
-| Trong ngày | 45.000 đ | Trong ngày nếu đặt trước 14:00 | Không áp dụng |
-| Nhận tại cửa hàng | Miễn phí | Sẵn sàng sau 2 giờ nếu cửa hàng còn hàng | Sẵn sàng sau 2 giờ nếu cửa hàng còn hàng |
+·         **Trước khi Đã đóng gói:** Khách hàng được hủy đơn hoặc đổi hương vị sữa, số lượng, địa chỉ giao hàng miễn phí trực tiếp trên ứng dụng hoặc qua hotline 1900 636 979\.
 
-Ngày làm việc là từ thứ Hai đến thứ Bảy, không tính ngày lễ. Thời gian giao tính từ lúc đơn Đã xác nhận. StrideFit chỉ giao hàng trong lãnh thổ Việt Nam.
+·         **Sau khi Đã đóng gói:** Đơn hàng không thể chỉnh sửa; khách hàng có thể từ chối nhận hàng hoặc thực hiện đổi trả theo quy định tại Mục 4\.
 
-### 3.2 Theo dõi đơn
+·         **Hoàn tiền hủy đơn:** Đơn đã thanh toán trước bị hủy sẽ được hoàn tiền về phương thức thanh toán ban đầu trong vòng 5 đến 7 ngày làm việc. Đơn chuyển khoản chưa thanh toán tự động hủy sau 24 giờ.
 
-Khi đơn chuyển sang Đang giao, khách nhận đường dẫn theo dõi qua SMS và email. Đường dẫn này cũng có trong mục Đơn hàng của tôi.
+**3\. Vận chuyển và giao hàng**
 
-### 3.3 Kiểm hàng khi nhận
+Giao hàng tiêu chuẩn miễn phí cho đơn từ 300.000 đ trở lên; đơn dưới mức này tính phí 20.000 đ (miễn phí mọi đơn hàng đăng ký giao định kỳ hằng tháng).
 
-Khách được mở kiện và kiểm tra sản phẩm trước mặt nhân viên giao hàng trước khi nhận. Khách không được mặc thử hoặc đi thử tại chỗ.
+**3.1 Hình thức, phí và thời gian giao hàng**
 
-### 3.4 Giao hàng không thành công
+| Hình thức | Phí vận chuyển | Hà Nội & TP. Hồ Chí Minh | Tỉnh thành khác |
+| :---- | :---- | :---- | :---- |
+| **Tiêu chuẩn** | 20.000 đ; miễn phí từ 300.000 đ | 1 đến 2 ngày làm việc | 2 đến 4 ngày làm việc |
+| **Giao nhanh 4H** | 35.000 đ | Trong 4 giờ nếu đặt trước 17:00 | Trong ngày tại các thành phố trực thuộc tỉnh |
+| **Giao định kỳ** | Miễn phí mọi đơn từ 1 thùng | Theo lịch cố định hằng tuần/tháng | Theo lịch cố định hằng tuần/tháng |
+| **Nhận tại cửa hàng** | Miễn phí | Sẵn sàng sau 1 giờ nếu cửa hàng còn tồn kho | Sẵn sàng sau 1 giờ nếu cửa hàng còn tồn kho |
 
-- Đơn vị vận chuyển giao tối đa 3 lần trong 3 ngày làm việc khác nhau.
-- Sau lần thứ ba không thành công, kiện hàng được chuyển về StrideFit và đơn bị hủy.
-- Đơn đã thanh toán trước được hoàn toàn bộ tiền hàng, trừ phí vận chuyển đã trả.
+ 
 
-### 3.5 Giao trễ, thất lạc hoặc hư hỏng
+Ngày làm việc tính từ thứ Hai đến thứ Bảy, không bao gồm Chủ nhật và ngày lễ theo quy định. Vinamilk bảo quản sữa trong thùng giữ nhiệt chuyên dụng suốt quá trình vận chuyển trong lãnh thổ Việt Nam.
 
-- **Giao trễ:** nếu kiện hàng trễ quá 3 ngày làm việc so với thời gian cam kết, StrideFit hoàn phí vận chuyển.
-- **Thất lạc:** nếu đơn vị vận chuyển xác nhận thất lạc, StrideFit gửi lại miễn phí hoặc hoàn toàn bộ tiền, tùy khách chọn.
-- **Hư hỏng khi vận chuyển:** khách báo trong 48 giờ kể từ khi nhận, kèm ảnh kiện hàng và sản phẩm. StrideFit đổi sản phẩm mới hoặc hoàn toàn bộ tiền.
+**3.2 Kiểm hàng, giao không thành công và sự cố vận chuyển**
 
-## 4. Đổi trả và hoàn tiền
+·         **Kiểm hàng khi nhận:** Khách hàng được mở thùng kiểm tra ngoại quan hộp sữa, hạn sử dụng và lớp phủ bảo vệ mã QR trước mặt nhân viên giao hàng; không được mở nắp hoặc cắm ống hút thử sản phẩm.
 
-Khách được trả phần lớn sản phẩm trong 30 ngày kể từ ngày nhận hàng (45 ngày với hội viên StrideClub hạng Vàng) và được hoàn đủ tiền, với điều kiện sản phẩm chưa mặc, chưa giặt và còn nguyên tem mác.
+·         **Giao không thành công:** Đơn vị vận chuyển liên hệ giao tối đa 3 lần trong 3 ngày làm việc liên tiếp. Sau 3 lần không thành công, đơn hàng hoàn về kho và tiền hàng (trừ phí vận chuyển) được hoàn lại.
 
-### 4.1 Điều kiện trả hàng
+·         **Giao trễ hoặc hư hỏng:** Nếu giao trễ quá 2 ngày làm việc so với cam kết, Vinamilk hoàn phí vận chuyển và tặng 50 điểm KidClub. Nếu hộp sữa bị móp méo, rò rỉ hoặc trầy xước mã QR khi vận chuyển, khách hàng báo trong vòng 48 giờ kèm ảnh chụp để được đổi thùng mới miễn phí.
 
-Sản phẩm được nhận trả khi đáp ứng đủ bốn điều kiện:
+**4\. Đổi trả và hoàn tiền sản phẩm**
 
-1. Trả trong 30 ngày kể từ ngày nhận hàng (hoặc ngày mua, với đơn mua tại cửa hàng). Hội viên hạng Vàng được 45 ngày.
-2. Sản phẩm chưa mặc, chưa giặt, không hư hỏng. Giày chỉ được đi thử trong nhà và đế phải sạch.
-3. Còn nguyên tem mác; giày phải kèm hộp gốc.
-4. Khách có bằng chứng mua hàng: mã đơn, hóa đơn, hoặc số điện thoại đã dùng để đặt đơn.
+Khách hàng được đổi trả sản phẩm sữa trong vòng 14 ngày kể từ ngày nhận hàng nếu sản phẩm còn nguyên vẹn, chưa mở nắp, chưa kích hoạt mã QR phần thưởng và còn hạn sử dụng tối thiểu 60 ngày.
 
-### 4.2 Sản phẩm không được trả
+**4.1 Điều kiện chấp nhận trả hàng**
 
-| Sản phẩm | Lý do |
-| --- | --- |
-| Đồ lót, áo ngực thể thao, tất và đồ bơi đã mở niêm phong | Vệ sinh |
-| Hàng Final Sale (có nhãn Final Sale, giảm từ 50% trở lên) | Hàng thanh lý |
-| Sản phẩm in tên hoặc số theo yêu cầu | Làm riêng theo đơn |
-| Thẻ quà tặng | Giá trị trả trước |
-| Bình nước và dụng cụ bảo vệ răng đã mở | Vệ sinh |
+1\.    Yêu cầu trả hàng được gửi trong vòng 14 ngày kể từ ngày nhận hàng (hoặc ngày mua trên hóa đơn tại cửa hàng Giấc Mơ Sữa Việt).
 
-Các sản phẩm trên vẫn được trả nếu bị lỗi khi nhận, hoặc StrideFit giao nhầm hàng.
+2\.    Sản phẩm còn nguyên màng co lốc, chưa mở nắp hộp/chai, bao bì không móp méo, ẩm mốc hay biến dạng.
 
-### 4.3 Các bước trả hàng
+3\.    Sản phẩm còn hạn sử dụng tối thiểu 60 ngày tính tại thời điểm Vinamilk tiếp nhận lại hàng.
 
-1. Mở mục Đơn hàng của tôi trên ứng dụng hoặc website và chọn **Yêu cầu trả hàng**, hoặc gọi 1900 0000.
-2. Chọn lý do và cách trả: đơn vị vận chuyển đến lấy, hoặc mang đến bất kỳ cửa hàng StrideFit nào.
-3. Đóng gói sản phẩm cùng tem mác và hộp. Nếu chọn lấy tận nơi, in hoặc đưa mã trả hàng cho nhân viên giao nhận.
-4. StrideFit kiểm tra sản phẩm trong 2 ngày làm việc kể từ khi nhận được.
-5. Tiền được hoàn sau khi sản phẩm đạt kiểm tra.
+4\.    Khách hàng cung cấp được bằng chứng mua hàng hợp lệ (mã đơn hàng, hóa đơn điện tử hoặc số điện thoại thành viên).
 
-### 4.4 Phí vận chuyển khi trả hàng
+**4.2 Sản phẩm không áp dụng trả hàng**
 
-| Lý do trả | Lấy tận nơi | Mang đến cửa hàng |
-| --- | --- | --- |
-| Đổi ý, đặt nhầm cỡ | Trừ 30.000 đ vào tiền hoàn | Miễn phí |
-| Sản phẩm lỗi, giao nhầm, hư hỏng khi vận chuyển | Miễn phí | Miễn phí |
+| Trường hợp sản phẩm | Lý do áp dụng |
+| :---- | :---- |
+| **Hộp/lốc sữa đã xé màng co, đã mở nắp hoặc đã cắm ống hút** | Đảm bảo an toàn vệ sinh thực phẩm |
+| **Sản phẩm khuyến mãi tặng kèm hoặc hàng giảm giá cận hạn (dưới 45 ngày)** | Chính sách thanh lý và quà tặng đi kèm |
+| **Sản phẩm bảo quản sai nhiệt độ hướng dẫn gây biến chất sau khi nhận** | Lỗi bảo quản từ phía người sử dụng |
+| **Phiếu quà tặng điện tử Vinamilk đã kích hoạt** | Giá trị trả trước đã phát hành |
 
-### 4.5 Hình thức và thời gian hoàn tiền
+ 
 
-| Thanh toán ban đầu | Hoàn về | Thời gian sau khi đạt kiểm tra |
-| --- | --- | --- |
-| Thẻ tín dụng hoặc ghi nợ | Chính thẻ đó | 5 đến 7 ngày làm việc |
-| Ví điện tử | Chính ví đó | 1 đến 3 ngày làm việc |
-| Chuyển khoản | Tài khoản đã chuyển | 3 đến 5 ngày làm việc |
-| Thanh toán khi nhận hàng (COD) | Tài khoản ngân hàng do khách cung cấp | 3 đến 5 ngày làm việc |
-| Thẻ quà tặng | Số dư thẻ quà tặng | Trong 24 giờ |
-| Tiền mặt tại cửa hàng | Tiền mặt tại cửa hàng | Ngay lập tức |
+Các trường hợp trên vẫn được đổi trả và hoàn tiền 100% nếu sản phẩm bị lỗi chất lượng từ nhà sản xuất hoặc Vinamilk giao sai hương vị/quy cách.
 
-Phí vận chuyển ban đầu chỉ được hoàn khi việc trả hàng do lỗi của StrideFit hoặc do sản phẩm lỗi. Điểm đã tích cho sản phẩm bị trả sẽ bị trừ khỏi tài khoản hội viên.
+**4.3 Quy trình và phí vận chuyển trả hàng**
 
-### 4.6 Khi yêu cầu trả hàng bị từ chối
+·         **Quy trình 4 bước:** (1) Chọn Yêu cầu trả hàng trong mục Đơn hàng của tôi hoặc gọi 1900 636 979; (2) Chọn hình thức nhân viên đến lấy tận nơi hoặc mang ra cửa hàng Giấc Mơ Sữa Việt; (3) Đóng gói sản phẩm nguyên vẹn; (4) Vinamilk kiểm định chất lượng trong 2 ngày làm việc và tiến hành hoàn tiền.
 
-Nếu sản phẩm không đạt kiểm tra, StrideFit liên hệ khách kèm ảnh và lý do, rồi gửi trả sản phẩm miễn phí. Khách không đồng ý có thể yêu cầu trưởng nhóm Trải nghiệm khách hàng xem xét lại (mục 10).
+·         **Phí vận chuyển trả hàng:** Miễn phí tại tất cả cửa hàng Giấc Mơ Sữa Việt và miễn phí lấy tận nơi nếu lỗi thuộc về Vinamilk. Trường hợp khách đổi ý đặt nhầm hương vị và yêu cầu lấy tận nơi, phí thu hồi là 20.000 đ (khấu trừ vào tiền hoàn).
 
-## 5. Đổi hàng và bảng kích cỡ
+**4.4 Hình thức và thời gian hoàn tiền**
 
-Mỗi đơn được đổi cỡ hoặc đổi màu miễn phí một lần trong 30 ngày kể từ ngày nhận hàng, theo cùng điều kiện sản phẩm như khi trả hàng (mục 4.1).
+| Phương thức thanh toán ban đầu | Kênh hoàn tiền | Thời gian xử lý sau kiểm định |
+| :---- | :---- | :---- |
+| **Thẻ tín dụng / ghi nợ quốc tế** | Hoàn về chính thẻ đã thanh toán | 5 đến 7 ngày làm việc |
+| **Ví điện tử (MoMo, ZaloPay, VNPay)** | Hoàn về chính tài khoản ví đó | 1 đến 3 ngày làm việc |
+| **Chuyển khoản ngân hàng / COD** | Chuyển khoản vào tài khoản ngân hàng khách cung cấp | 3 đến 5 ngày làm việc |
+| **Phiếu quà tặng điện tử Vinamilk** | Hoàn lại số dư vào mã quà tặng | Trong vòng 24 giờ |
+| **Tiền mặt tại cửa hàng** | Hoàn tiền mặt trực tiếp tại quầy | Ngay lập tức |
 
-### 5.1 Quy định đổi hàng
+ 
 
-- **Lần đổi đầu tiên của mỗi đơn:** miễn phí, gồm cả lấy hàng tận nơi và giao sản phẩm mới.
-- **Các lần đổi tiếp theo trên cùng đơn:** phí vận chuyển 30.000 đ mỗi lần, hoặc miễn phí tại cửa hàng.
-- **Chênh lệch giá:** sản phẩm mới đắt hơn thì khách trả thêm phần chênh; rẻ hơn thì phần chênh được hoàn theo mục 4.5.
-- **Hết hàng:** nếu cỡ hoặc màu muốn đổi đã hết, khách chọn sản phẩm khác hoặc nhận hoàn đủ tiền.
-- **Sản phẩm thuộc mục 4.2** không được đổi, trừ khi bị lỗi.
+**5\. Trải nghiệm AI tạo sinh & Bao bì tương tác QR động**
 
-### 5.2 Bảng cỡ áo và quần
+Mỗi hộp hoặc lốc sữa Vinamilk KidStory tích hợp một mã QR động định danh duy nhất (Serialized Dynamic QR), cho phép phụ huynh nhập thông tin độ tuổi và sở thích của trẻ để AI tạo sinh sáng tạo câu chuyện cổ tích cá nhân hóa kèm giọng đọc truyền cảm.
 
-| Cỡ | Ngực (cm) | Eo (cm) | Hông (cm) | Chiều cao tham khảo (cm) |
-| --- | --- | --- | --- | --- |
-| XS | 78 đến 84 | 62 đến 68 | 84 đến 90 | 150 đến 160 |
-| S | 84 đến 90 | 68 đến 74 | 90 đến 96 | 155 đến 165 |
-| M | 90 đến 96 | 74 đến 80 | 96 đến 102 | 160 đến 172 |
-| L | 96 đến 102 | 80 đến 86 | 102 đến 108 | 168 đến 178 |
-| XL | 102 đến 110 | 86 đến 94 | 108 đến 114 | 174 đến 184 |
-| XXL | 110 đến 118 | 94 đến 102 | 114 đến 120 | 180 đến 190 |
+**5.1 Quy tắc kích hoạt mã QR động và hạn mức tạo truyện**
 
-Nếu số đo nằm giữa hai cỡ, chọn cỡ nhỏ hơn cho đồ bó và quần legging, chọn cỡ lớn hơn cho áo khoác và hoodie.
+·         **Cơ chế mã QR động:** Khác với mã vạch tĩnh truyền thống, mỗi mã QR trên bao bì Vinamilk KidStory chứa chuỗi định danh biến thiên gắn với lô sản xuất, khu vực phân phối và trạng thái kích hoạt theo thời gian thực.
 
-### 5.3 Bảng cỡ giày
+·         **Hạn mức sáng tạo truyện:** Mỗi mã QR trên 01 hộp sữa lẻ cho phép tạo 01 câu chuyện cổ tích AI mới; mỗi mã QR trên 01 lốc 4 hộp cho phép tạo 05 câu chuyện cổ tích AI mới (bao gồm 01 truyện thưởng thêm).
 
-| Chiều dài bàn chân (cm) | EU | US nam | US nữ |
-| --- | --- | --- | --- |
-| 22,5 | 36 | 4 | 5,5 |
-| 23,5 | 37,5 | 5 | 6,5 |
-| 24,5 | 39 | 6,5 | 8 |
-| 25,5 | 40,5 | 7,5 | 9 |
-| 26,5 | 42 | 8,5 | 10 |
-| 27,5 | 43 | 9,5 | 11 |
-| 28,5 | 44,5 | 10,5 | 12 |
+·         **Lưu trữ và nghe lại:** Toàn bộ câu chuyện đã tạo được lưu tự động trong Tủ sách của bé trên tài khoản phụ huynh; bé có thể đọc lại hoặc nghe kể chuyện bằng giọng đọc AI miễn phí không giới hạn số lần trong 24 tháng.
 
-Đo bàn chân vào buổi tối, khi đang đứng. Giày chạy bộ nên dư khoảng 1 cm trước ngón chân dài nhất.
+·         **Thời hạn kích hoạt mã:** Mã QR động có hiệu lực kích hoạt từ ngày sản xuất đến hết 30 ngày sau hạn sử dụng in trên bao bì.
 
-## 6. Bảo hành và bảo quản sản phẩm
+**5.2 Tham số cá nhân hóa câu chuyện cổ tích theo độ tuổi**
 
-StrideFit sửa, đổi hoặc hoàn tiền cho sản phẩm có lỗi sản xuất trong 90 ngày với quần áo và phụ kiện, và trong 6 tháng với giày, tính từ ngày nhận hàng.
+Phụ huynh cung cấp 4 thông tin cơ bản (tên gọi thân mật của bé, nhóm độ tuổi, sở thích chủ đạo và bài học giáo dục mong muốn) để mô hình AI tạo sinh điều chỉnh cấu trúc cốt truyện, vốn từ vựng và thời lượng phù hợp:
 
-### 6.1 Phạm vi bảo hành
+| Nhóm tuổi | Độ dài & Thời lượng | Phong cách ngôn ngữ AI | Chủ đề & Bài học gợi ý |
+| :---- | :---- | :---- | :---- |
+| **3 – 5 tuổi
+ (Mầm non)** | 250 – 350 chữ
+ (Khoảng 2 – 3 phút nghe) | Câu ngắn, giàu vần điệu, từ tượng thanh vui nhộn, lặp lại cấu trúc dễ nhớ | Thế giới động vật, thói quen uống sữa, đánh răng, chia sẻ đồ chơi |
+| **6 – 8 tuổi
+ (Nhi đồng)** | 450 – 650 chữ
+ (Khoảng 4 – 5 phút nghe) | Giàu hình ảnh tưởng tượng, có tình huống giải đố nhẹ nhàng, đối thoại sinh động | Khám phá vũ trụ, khủng long, bảo vệ thiên nhiên, lòng dũng cảm |
+| **9 – 11 tuổi
+ (Thiếu niên)** | 700 – 950 chữ
+ (Khoảng 6 – 8 phút nghe) | Cốt truyện phiêu lưu nhiều nút thắt, lồng ghép kiến thức khoa học và lịch sử Việt Nam | Sáng tạo công nghệ, tinh thần đồng đội, vượt qua thử thách, lòng biết ơn |
 
-| Được bảo hành | Không được bảo hành |
-| --- | --- |
-| Bung đường may, tuột chỉ | Hao mòn thông thường, gồm mòn đế và xù lông vải |
-| Đế giày bong khỏi thân giày | Hư hỏng do sấy máy, thuốc tẩy hoặc ủi trái với nhãn hướng dẫn |
-| Hỏng khóa kéo, cúc bấm, dây rút | Vết cắt, cháy, thú cưng cắn và tai nạn |
-| Ra màu ở lần giặt đầu dù đã làm theo nhãn hướng dẫn | Không vừa ý về độ vừa vặn sau khi đã sử dụng |
-| Hình in hoặc logo bong tróc trong thời hạn bảo hành | Sản phẩm mua từ nơi bán không được ủy quyền |
+ 
 
-### 6.2 Cách yêu cầu bảo hành
+**5.3 Bộ lọc an toàn nội dung trẻ em (AI Safety Guardrails)**
 
-1. Gửi mã đơn và 2 đến 3 ảnh chụp rõ lỗi qua mục Đơn hàng của tôi, email care@stridefit.example, hoặc mang sản phẩm đến cửa hàng.
-2. StrideFit phản hồi trong 2 ngày làm việc.
-3. Yêu cầu được duyệt sẽ được đổi sản phẩm cùng loại. Nếu hết hàng, khách chọn sản phẩm khác cùng giá trị hoặc nhận hoàn đủ tiền.
+·         **Kiểm duyệt 3 lớp tự động:** Mọi câu chuyện do AI tạo sinh đều đi qua bộ lọc từ khóa đầu vào, bộ lọc ngữ nghĩa đầu ra và quy chuẩn văn hóa giáo dục Việt Nam trước khi hiển thị cho trẻ em.
 
-### 6.3 Hướng dẫn bảo quản
+·         **Nội dung cấm tuyệt đối:** Hệ thống từ chối và tự động điều hướng tích cực đối với mọi yêu cầu chứa yếu tố bạo lực, kinh dị, phân biệt đối xử, ngôn từ phản cảm hoặc thông tin nhạy cảm không phù hợp lứa tuổi.
 
-- Giặt vải kỹ thuật bằng nước lạnh (từ 30°C trở xuống), lộn trái, giặt chung với đồ cùng màu.
-- Không dùng nước xả vải vì làm giảm khả năng thấm hút mồ hôi.
-- Phơi trong bóng râm. Không sấy máy, không ủi lên hình in.
-- Vệ sinh giày bằng tay với bàn chải mềm. Không giặt máy, không hong gần nguồn nhiệt.
-- Nên thay giày chạy bộ sau khoảng 600 đến 800 km sử dụng.
+·         **Quyền tạo lại truyện (Regenerate):** Nếu câu chuyện tạo ra chưa đúng sở thích của bé, phụ huynh được phép nhấn Tạo lại câu chuyện tối đa 02 lần miễn phí cho mỗi lượt kích hoạt mã QR.
 
-## 7. Hội viên StrideClub
+**6\. Bảo hành chất lượng sản phẩm và hỗ trợ kỹ thuật QR**
 
-StrideClub miễn phí tham gia và tích 1 điểm cho mỗi 10.000 đ chi tiêu; mỗi điểm trị giá 100 đ khi mua hàng lần sau.
+Vinamilk cam kết đổi mới 100% hoặc hoàn tiền gấp đôi giá trị sản phẩm nếu phát hiện lỗi chất lượng sữa từ nhà sản xuất trong suốt thời hạn sử dụng, đồng thời hỗ trợ cấp bù lượt tạo truyện AI trong vòng 2 giờ nếu mã QR trên bao bì gặp lỗi in ấn.
 
-### 7.1 Hạng và quyền lợi
+**6.1 Phạm vi bảo hành chất lượng & kỹ thuật**
 
-| Quyền lợi | Đồng | Bạc | Vàng |
-| --- | --- | --- | --- |
-| Chi tiêu trong 12 tháng gần nhất | Dưới 3.000.000 đ | 3.000.000 đến 9.999.999 đ | Từ 10.000.000 đ |
-| Điểm cho mỗi 10.000 đ | 1 | 1,5 | 2 |
-| Thời hạn trả hàng | 30 ngày | 30 ngày | 45 ngày |
-| Miễn phí giao tiêu chuẩn cho đơn từ | 800.000 đ | 500.000 đ | Mọi đơn |
-| Voucher sinh nhật | 10% | 15% | 20% |
-| Mua trước đợt giảm giá | Không | Trước 24 giờ | Trước 48 giờ |
+| Được bảo hành & Đổi mới miễn phí | Không thuộc phạm vi bảo hành |
+| :---- | :---- |
+| **Sữa bị vón cục, chua, biến mùi hoặc phồng hộp dù còn hạn sử dụng và bao bì nguyên vẹn** | Hư hỏng do để sản phẩm dưới ánh nắng trực tiếp hoặc nơi có nhiệt độ trên 35°C |
+| **Mã QR động trên bao bì bị nhòe mực, mất góc định vị hoặc hệ thống báo lỗi không thể quét** | Mã QR đã được quét và sử dụng hết lượt tạo truyện trên tài khoản khác |
+| **Thiếu ống hút đính kèm trên hộp sữa hoặc lỗi niêm phong nắp chai từ dây chuyền đóng gói** | Hộp sữa bị rách, thủng do va đập hoặc vật sắc nhọn sau khi khách đã nhận hàng |
+| **Lỗi âm thanh giọng đọc AI bị ngắt quãng hoặc không tải được nội dung truyện đã kích hoạt** | Lỗi kết nối mạng Internet từ thiết bị di động của người dùng |
 
-### 7.2 Quy định về điểm
+ 
 
-- Điểm được cộng khi đơn chuyển sang trạng thái Đã giao.
-- Điểm hết hạn sau 12 tháng kể từ ngày tích.
-- Mỗi lần đổi tối thiểu 50 điểm, tối đa bằng 30% giá trị đơn hàng.
-- Không tích điểm khi mua thẻ quà tặng và trên phí vận chuyển.
-- Điểm gắn với cá nhân, không chuyển nhượng và không quy đổi thành tiền mặt.
+**6.2 Quy trình báo lỗi chất lượng hoặc mã QR**
 
-### 7.3 Xét hạng
+5\.    Phụ huynh giữ lại vỏ hộp sữa có in mã QR và ngày sản xuất/hạn sử dụng (NSX/HSD), chụp 2 đến 3 ảnh rõ nét gửi qua mục Hỗ trợ StoryQR trên ứng dụng hoặc email cx-storyqr@vinamilk.example.
 
-Hạng được tính lại vào ngày đầu mỗi tháng, dựa trên chi tiêu 12 tháng trước đó sau khi trừ hàng đã trả.
+6\.    Đối với lỗi mã QR không quét được: Bộ phận kỹ thuật cấp bù ngay mã kích hoạt truyện AI điện tử trong vòng 2 giờ làm việc.
 
-## 8. Khuyến mãi và thẻ quà tặng
+7\.    Đối với lỗi chất lượng sữa: Nhân viên CSKH liên hệ xác nhận trong 24 giờ và thực hiện đổi sản phẩm mới tận nhà hoặc tại cửa hàng Giấc Mơ Sữa Việt gần nhất.
 
-Mỗi đơn dùng được một mã voucher; mã này được dùng chung với điểm StrideClub nhưng không dùng chung với voucher khác.
+**7\. Chương trình hội viên Vinamilk KidClub**
 
-### 8.1 Quy định về voucher
+Phụ huynh tham gia miễn phí chương trình Vinamilk KidClub để tích lũy điểm kép từ cả hóa đơn mua sữa lẫn lượt quét mã QR kể chuyện trên bao bì; mỗi điểm KidClub có giá trị quy đổi tương đương 100 đ khi mua hàng hoặc đổi quà giáo dục cho bé.
 
-- Voucher áp dụng cho sản phẩm nguyên giá, trừ khi điều khoản của voucher ghi khác.
-- Voucher không áp dụng cho thẻ quà tặng, phí vận chuyển và hàng Final Sale.
-- Nếu khách trả một phần đơn hàng, mức giảm của voucher được chia theo tỷ lệ giá từng sản phẩm; tiền hoàn là số tiền khách thực trả cho sản phẩm bị trả.
-- Voucher hết hạn không được gia hạn hoặc cấp lại.
-- **Điều chỉnh giá:** nếu sản phẩm giảm giá trong 7 ngày kể từ ngày nhận hàng, khách có thể yêu cầu nhận phần chênh lệch dưới dạng điểm StrideClub. Không áp dụng cho flash sale dưới 24 giờ.
+**7.1 Hạng hội viên và quyền lợi**
 
-### 8.2 Thẻ quà tặng
+| Quyền lợi thành viên | Hạng Mầm Xanh | Hạng Sao Bạc | Hạng Mặt Trời Vàng |
+| :---- | :---- | :---- | :---- |
+| **Chi tiêu tích lũy trong 12 tháng** | Dưới 2.000.000 đ | 2.000.000 – 5.999.999 đ | Từ 6.000.000 đ trở lên |
+| **Điểm mua hàng (mỗi 10.000 đ)** | 1 điểm | 1,5 điểm | 2 điểm |
+| **Điểm thưởng quét mã StoryQR** | \+2 điểm / mã QR | \+3 điểm / mã QR | \+4 điểm / mã QR |
+| **Miễn phí giao hàng tiêu chuẩn** | Đơn từ 300.000 đ | Đơn từ 150.000 đ | Mọi đơn hàng |
+| **Quà sinh nhật của bé** | Voucher giảm 10% | Voucher 15% \+ 03 truyện AI | Sách truyện AI in tên bé |
+| **Giọng đọc nhân vật AI độc quyền** | 3 giọng đọc tiêu chuẩn | 6 giọng đọc nhân vật | Toàn bộ thư viện 12 giọng đọc |
 
-| Quy định | Chi tiết |
-| --- | --- |
-| Mệnh giá | 200.000, 500.000, 1.000.000 hoặc 2.000.000 đ |
-| Hạn sử dụng | 12 tháng kể từ ngày mua |
-| Nơi sử dụng | Website, ứng dụng và mọi cửa hàng |
-| Dùng một phần | Được, số dư giữ lại trên thẻ |
-| Hoàn tiền hoặc đổi tiền mặt | Không áp dụng |
-| Mất thẻ | Chỉ cấp lại khi có email mua hàng hoặc hóa đơn gốc |
+ 
 
-## 9. Quyền riêng tư và dữ liệu
+**7.2 Quy định tích điểm và xét hạng**
 
-StrideFit chỉ thu thập dữ liệu cần thiết để xử lý đơn hàng và vận hành StrideClub, và không bao giờ bán dữ liệu khách hàng.
+·         Điểm mua hàng được cộng tự động khi đơn hàng đạt trạng thái Đã giao; điểm thưởng StoryQR được cộng ngay sau khi hoàn tất tạo câu chuyện AI đầu tiên của mã QR đó.
 
-### 9.1 Dữ liệu thu thập và mục đích
+·         Điểm KidClub có thời hạn sử dụng 12 tháng kể từ ngày tích lũy. Mỗi lần thanh toán được đổi tối thiểu 50 điểm và tối đa bằng 30% giá trị đơn hàng.
 
-| Dữ liệu | Mục đích | Thời gian lưu |
-| --- | --- | --- |
-| Họ tên, số điện thoại, địa chỉ giao hàng | Giao hàng, liên hệ về đơn hàng | 5 năm sau đơn hàng cuối |
-| Email | Xác nhận đơn, hóa đơn, tiếp thị nếu khách đồng ý | Đến khi khách hủy đăng ký hoặc xóa tài khoản |
-| Lịch sử mua hàng | Đổi trả, bảo hành, xét hạng StrideClub | 5 năm sau đơn hàng cuối |
-| Thông tin thanh toán | Do đơn vị thanh toán xử lý. StrideFit không lưu số thẻ | Không lưu |
-| Nội dung trò chuyện với Stridey | Trả lời câu hỏi, cải thiện chất lượng trả lời | 12 tháng |
+·         Hạng thành viên được hệ thống tự động xét lại vào ngày 01 hằng tháng dựa trên tổng chi tiêu thực tế trong 12 tháng liền trước.
 
-### 9.2 Khi trò chuyện với Stridey
+**8\. Tối ưu kinh doanh, khuyến mãi và đề xuất thông minh**
 
-- Stridey là trợ lý AI, không phải con người, và nói rõ điều này ở đầu mỗi cuộc trò chuyện.
-- Stridey không bao giờ hỏi số thẻ, mật khẩu hoặc mã OTP. Khách không nên gửi các thông tin này trong khung chat.
-- Stridey giải thích chính sách. Stridey không duyệt hoàn tiền, không sửa đơn và không xem được thông tin thanh toán. Các yêu cầu đó được chuyển cho nhân viên.
-- Khách có thể yêu cầu gặp nhân viên bất cứ lúc nào bằng cách gõ **nhân viên**.
+Hệ thống QR động kết nối dữ liệu hành vi tiêu dùng theo thời gian thực để tự động đề xuất ưu đãi tái mua hàng cá nhân hóa sau mỗi câu chuyện cổ tích, đồng thời tối ưu hóa phân bổ tồn kho và chiến dịch tiếp thị theo từng khu vực.
 
-### 9.3 Quyền của khách hàng
+**8.1 Cơ chế đề xuất ưu đãi cá nhân hóa sau trải nghiệm StoryQR**
 
-Khách có thể yêu cầu xem, chỉnh sửa hoặc xóa dữ liệu cá nhân, và rút lại đồng ý nhận tiếp thị, bằng cách gửi email đến privacy@stridefit.example. StrideFit phản hồi trong 7 ngày làm việc. StrideFit xử lý dữ liệu cá nhân theo Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15.
+·         **Ưu đãi liền mạch cuối truyện:** Ngay sau khi bé nghe xong câu chuyện cổ tích, màn hình phụ huynh hiển thị thẻ ưu đãi cá nhân hóa (ví dụ: giảm 15.000 đ cho lốc tiếp theo hoặc tặng 01 hộp cùng vị) dựa trên tần suất quét mã và hương vị sữa bé yêu thích.
 
-## 10. Liên hệ và chuyển tiếp cho nhân viên
+·         **Tối ưu hóa tồn kho theo vùng (Dynamic Inventory Routing):** Dữ liệu quét mã QR động giúp hệ thống nhận diện tỷ lệ tiêu thụ thực tế tại từng quận/huyện, từ đó tự động kích hoạt mã giảm giá đẩy hàng nhanh đối với các lô sữa có hạn sử dụng dưới 90 ngày tại khu vực đó.
 
-Stridey trả lời câu hỏi về chính sách 24/7; nhân viên hỗ trợ làm việc từ 8:00 đến 21:00 hằng ngày.
+·         **Quy tắc áp dụng mã khuyến mãi:** Mỗi đơn hàng chỉ áp dụng tối đa 01 mã ưu đãi từ StoryQR, được phép dùng chung với điểm KidClub nhưng không cộng dồn với các mã giảm giá khác.
 
-### 10.1 Kênh liên hệ
+**8.2 Quà tặng đổi điểm và ấn phẩm sách truyện cá nhân hóa**
+
+| Hạng mục quà tặng | Chi tiết quy đổi & Sử dụng |
+| :---- | :---- |
+| **Sách truyện cổ tích in tên bé** | Dùng 500 điểm KidClub để chọn 05 câu chuyện AI yêu thích nhất in thành sách bìa cứng minh họa màu giao tận nhà trong 5 – 7 ngày làm việc |
+| **Phiếu quà tặng điện tử Vinamilk** | Các mệnh giá 100.000 đ, 200.000 đ và 500.000 đ; hiệu lực 12 tháng trên website, ứng dụng và cửa hàng Giấc Mơ Sữa Việt |
+| **Bộ thẻ học từ vựng song ngữ AI** | Đổi bằng 250 điểm KidClub, trích xuất từ chính các nhân vật trong câu chuyện bé đã tạo |
+
+ 
+
+**9\. Quyền riêng tư và bảo vệ dữ liệu trẻ em**
+
+Vinamilk chỉ thu thập dữ liệu tối thiểu từ phụ huynh để cá nhân hóa trải nghiệm kể chuyện AI và xử lý đơn hàng; cam kết tuyệt đối không thu thập dữ liệu định danh trực tiếp của trẻ em dưới 16 tuổi và không bán dữ liệu cho bất kỳ bên thứ ba nào.
+
+**9.1 Danh mục dữ liệu thu thập và thời hạn lưu trữ**
+
+| Loại dữ liệu | Mục đích sử dụng | Thời hạn lưu trữ |
+| :---- | :---- | :---- |
+| **Họ tên, số điện thoại, địa chỉ của phụ huynh** | Xử lý đơn hàng, giao nhận sữa và định danh tài khoản KidClub | 5 năm kể từ giao dịch cuối cùng |
+| **Tên gọi thân mật, nhóm tuổi và sở thích của bé** | Làm tham số đầu vào để AI tạo sinh câu chuyện cổ tích phù hợp lứa tuổi | Đến khi phụ huynh xóa hồ sơ bé hoặc yêu cầu hủy dữ liệu |
+| **Dữ liệu quét mã QR động (vị trí cấp quận/huyện, thời điểm quét)** | Xác thực bao bì chính hãng, chống làm giả mã thưởng và tối ưu tồn kho khu vực | 24 tháng (dữ liệu đã ẩn danh hóa) |
+| **Thông tin thanh toán** | Do cổng thanh toán đối tác đạt chuẩn PCI-DSS xử lý; Vinamilk không lưu số thẻ | Không lưu trữ trên hệ thống Vinamilk |
+| **Nội dung trò chuyện với trợ lý Vinabee** | Giải đáp chính sách, hỗ trợ kỹ thuật và nâng cao độ chính xác của trợ lý ảo | 12 tháng kể từ phiên trò chuyện |
+
+ 
+
+**9.2 Nguyên tắc bảo vệ trẻ em và tương tác với Vinabee**
+
+·         **Xác nhận quyền giám hộ:** Chỉ phụ huynh hoặc người giám hộ hợp pháp từ đủ 18 tuổi trở lên mới được nhập thông tin độ tuổi, sở thích của trẻ trên giao diện StoryQR; hệ thống không thu thập ảnh chân dung thật, số định danh cá nhân hay trường học của trẻ.
+
+·         **Dữ liệu huấn luyện AI:** Các câu chuyện được tạo ra không sử dụng thông tin định danh cá nhân của trẻ để huấn luyện lại mô hình AI công cộng.
+
+·         **Minh bạch trợ lý ảo:** Vinabee luôn thông báo rõ mình là trợ lý AI ở đầu cuộc trò chuyện, không bao giờ hỏi mật khẩu, mã OTP hay thông tin thẻ ngân hàng. Phụ huynh có thể gõ "nhân viên" bất cứ lúc nào để kết nối với tư vấn viên.
+
+**9.3 Quyền của phụ huynh đối với dữ liệu**
+
+Phụ huynh có toàn quyền xem, chỉnh sửa hồ sơ sở thích của bé, tải xuống toàn bộ truyện đã tạo hoặc yêu cầu xóa vĩnh viễn dữ liệu cá nhân bằng cách thao tác trong mục Quyền riêng tư trên ứng dụng hoặc gửi email đến privacy@vinamilk.example. Vinamilk xử lý yêu cầu trong vòng 7 ngày làm việc và tuân thủ nghiêm ngặt Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15.
+
+**10\. Liên hệ và chuyển tiếp cho nhân viên hỗ trợ**
+
+Trợ lý Vinabee giải đáp thắc mắc về chính sách và hướng dẫn sử dụng StoryQR 24/7; đội ngũ tư vấn viên làm việc từ 8:00 đến 21:00 hằng ngày.
+
+**10.1 Kênh liên hệ hỗ trợ**
 
 | Kênh | Cách liên hệ | Giờ hoạt động | Thời gian phản hồi |
-| --- | --- | --- | --- |
-| Chat với Stridey (AI) | Khung chat trên website và ứng dụng | 24/7 | Tức thì |
-| Chat với nhân viên | Gõ **nhân viên** trong khung chat | 8:00 đến 21:00 hằng ngày | Dưới 5 phút |
-| Hotline | 1900 0000 | 8:00 đến 21:00 hằng ngày | Ngay |
-| Email | care@stridefit.example | Mọi lúc | Trong 24 giờ |
-| Cửa hàng | 12 điểm, xem stridefit.example/stores | 9:00 đến 21:30 hằng ngày | Trực tiếp |
+| :---- | :---- | :---- | :---- |
+| **Chat với Vinabee** | Khung chat trên giao diện StoryQR, website và ứng dụng Vinamilk | 24/7 | Tức thì (dưới 3 giây) |
+| **Chat với nhân viên** | Gõ "nhân viên" trong khung chat | 8:00 đến 21:00 hằng ngày | Dưới 5 phút |
+| **Hotline CSKH** | 1900 636 979 | 8:00 đến 21:00 hằng ngày | Ngay lập tức |
+| **Email hỗ trợ** | cx-storyqr@vinamilk.example | Mọi lúc | Trong vòng 24 giờ |
+| **Cửa hàng trực tiếp** | Hệ thống Giấc Mơ Sữa Việt toàn quốc | 7:30 đến 21:30 hằng ngày | Trực tiếp tại quầy |
 
-### 10.2 Khi nào nhân viên tiếp nhận
+ 
 
-Stridey chuyển cuộc trò chuyện cho nhân viên, kèm toàn bộ lịch sử chat, trong các trường hợp sau:
+**10.2 Chuyển tiếp cho nhân viên và giải quyết khiếu nại**
 
-| Tình huống | Lý do |
-| --- | --- |
-| Khách yêu cầu gặp người thật | Quyền lựa chọn của khách |
-| Yêu cầu hoàn tiền, đổi hàng hoặc bảo hành cần phê duyệt | Chỉ nhân viên được duyệt tiền và thay đổi đơn |
-| Câu hỏi về một đơn hàng, khoản thanh toán hoặc tài khoản cụ thể | Stridey không xem được dữ liệu đơn hàng và thanh toán |
-| Khiếu nại, hoặc khách đang bức xúc | Cần sự cân nhắc và thấu cảm của con người |
-| Chấn thương, vấn đề an toàn hoặc pháp lý | Cần trưởng nhóm đã được đào tạo |
-| Câu trả lời không có trong sổ tay này | Stridey không đoán |
+Vinabee tự động chuyển toàn bộ lịch sử trò chuyện cho nhân viên khi phụ huynh yêu cầu gặp người thật, cần duyệt hoàn tiền/đổi hàng, báo cáo lỗi chất lượng sản phẩm sữa hoặc nội dung truyện AI chưa phù hợp. Ngoài giờ làm việc, Vinabee ghi nhận thông tin để nhân viên gọi lại trước 10:00 sáng hôm sau.
 
-Ngoài giờ làm việc, Stridey ghi lại họ tên, số điện thoại và câu hỏi của khách; nhân viên gọi lại trước 10:00 sáng hôm sau.
+8\.    Nhân viên xác nhận tiếp nhận khiếu nại của phụ huynh trong vòng 24 giờ.
 
-### 10.3 Khiếu nại
+9\.    Nhân viên đưa ra phương án giải quyết hoặc cập nhật tiến độ xử lý trong 3 ngày làm việc.
 
-1. Nhân viên xác nhận đã tiếp nhận khiếu nại trong 24 giờ.
-2. Nhân viên giải quyết hoặc cập nhật tiến độ trong 3 ngày làm việc.
-3. Nếu khách chưa hài lòng, trưởng nhóm Trải nghiệm khách hàng xem xét lại trong 5 ngày làm việc. Quyết định của trưởng nhóm là quan điểm cuối cùng của StrideFit.
+10\.  Nếu phụ huynh chưa hài lòng, Trưởng bộ phận Trải nghiệm Khách hàng xem xét lại và đưa ra quyết định cuối cùng trong vòng 5 ngày làm việc.
 
-## 11. Hỏi đáp nhanh
+**11\. Hỏi đáp nhanh (FAQ)**
 
-Câu trả lời ngắn cho 15 câu khách hỏi nhiều nhất. Mỗi câu dẫn về mục chứa quy định đầy đủ.
+Câu trả lời ngắn gọn cho 15 câu hỏi phổ biến nhất của phụ huynh về bao bì QR động, truyện cổ tích AI và chính sách mua hàng Vinamilk KidStory.
 
-| # | Câu hỏi | Trả lời | Mục |
-| --- | --- | --- | --- |
-| 1 | Tôi có bao lâu để trả hàng? | 30 ngày kể từ ngày nhận, hoặc 45 ngày với hội viên Vàng. Sản phẩm phải chưa mặc, chưa giặt, còn tem mác. | 4.1 |
-| 2 | Giày đã đi ra ngoài có trả được không? | Không. Giày chỉ được đi thử trong nhà và đế phải sạch. | 4.1 |
-| 3 | Hàng giảm giá có trả được không? | Được, trừ hàng có nhãn Final Sale (giảm từ 50% trở lên). | 4.2 |
-| 4 | Tất hoặc đồ lót có trả được không? | Chỉ khi chưa mở niêm phong, hoặc sản phẩm bị lỗi. | 4.2 |
-| 5 | Trả hàng tốn bao nhiêu? | Miễn phí tại cửa hàng. Lấy tận nơi mất 30.000 đ nếu đổi ý, miễn phí nếu hàng lỗi hoặc StrideFit sai sót. | 4.4 |
-| 6 | Khi nào tôi nhận được tiền hoàn? | Sau khi đạt kiểm tra: 5 đến 7 ngày làm việc về thẻ, 1 đến 3 ngày về ví, 3 đến 5 ngày về tài khoản ngân hàng. | 4.5 |
-| 7 | Tôi trả COD thì hoàn tiền thế nào? | Chuyển khoản vào tài khoản ngân hàng bạn cung cấp, trong 3 đến 5 ngày làm việc sau khi đạt kiểm tra. | 4.5 |
-| 8 | Đổi cỡ có mất phí không? | Lần đổi cỡ hoặc màu đầu tiên của mỗi đơn miễn phí. Các lần sau 30.000 đ, hoặc miễn phí tại cửa hàng. | 5.1 |
-| 9 | Phí giao hàng bao nhiêu? | Tiêu chuẩn 30.000 đ, miễn phí từ 800.000 đ. Giao nhanh 55.000 đ, giao trong ngày 45.000 đ. | 3.1 |
-| 10 | Bao lâu thì nhận được hàng? | Giao tiêu chuẩn mất 1 đến 2 ngày làm việc ở Hà Nội và TP. Hồ Chí Minh, 3 đến 5 ngày ở tỉnh thành khác. | 3.1 |
-| 11 | Tôi có hủy đơn được không? | Được, miễn phí, cho đến khi đơn chuyển sang Đã đóng gói. | 2.4 |
-| 12 | StrideFit có giao ra nước ngoài không? | Không. StrideFit chỉ giao trong lãnh thổ Việt Nam. | 3.1 |
-| 13 | Bảo hành bao lâu? | 90 ngày với quần áo và phụ kiện, 6 tháng với giày, áp dụng cho lỗi sản xuất. | 6 |
-| 14 | Tôi dùng hai mã voucher được không? | Không. Mỗi đơn một voucher, được dùng chung với điểm StrideClub. | 8 |
-| 15 | Làm sao để gặp nhân viên? | Gõ **nhân viên** trong khung chat hoặc gọi 1900 0000, từ 8:00 đến 21:00 hằng ngày. | 10.1 |
+| \# | Câu hỏi | Trả lời ngắn gọn | Mục |
+| :---- | :---- | :---- | :---- |
+| **1** | Làm sao để tạo truyện cổ tích AI cho bé từ hộp sữa? | Dùng camera điện thoại quét mã QR động in trên bao bì hộp/lốc sữa Vinamilk KidStory, nhập độ tuổi, tên gọi thân mật và sở thích của bé để AI sáng tạo truyện ngay trên trình duyệt. | 5.1 |
+| **2** | Tôi có cần tải ứng dụng riêng để đọc truyện không? | Không bắt buộc. Giao diện StoryQR chạy trực tiếp trên trình duyệt web khi quét mã QR, hoặc bạn có thể đăng nhập ứng dụng Vinamilk để lưu tủ sách lâu dài. | 2.1 |
+| **3** | Mỗi mã QR tạo được bao nhiêu câu chuyện? | Mã QR trên hộp lẻ tạo được 01 câu chuyện AI mới; mã QR trên lốc 4 hộp tạo được 05 câu chuyện AI mới. Truyện đã tạo được nghe lại miễn phí không giới hạn. | 5.1 |
+| **4** | Truyện do AI viết có an toàn cho trẻ nhỏ không? | Có. Hệ thống áp dụng bộ lọc kiểm duyệt 3 lớp theo chuẩn văn hóa giáo dục Việt Nam, tự động điều chỉnh từ vựng theo 3 nhóm tuổi (3–5, 6–8 và 9–11 tuổi). | 5.2, 5.3 |
+| **5** | Thông tin của bé cung cấp cho AI có được bảo mật không? | Tuyệt đối bảo mật. Vinamilk chỉ nhận thông tin từ phụ huynh, không thu thập ảnh hay định danh thật của trẻ và không bán dữ liệu cho bên thứ ba. | 9.1, 9.2 |
+| **6** | Mã QR trên hộp sữa bị mờ không quét được thì sao? | Phụ huynh chụp ảnh mã QR kèm hạn sử dụng gửi qua ứng dụng hoặc hotline 1900 636 979 để được đổi hộp mới hoặc cấp bù lượt tạo truyện AI trong ngày. | 6.1, 6.2 |
+| **7** | Đơn hàng bao nhiêu tiền thì được miễn phí giao hàng? | Đơn từ 300.000 đ trở lên được miễn phí giao tiêu chuẩn (từ 150.000 đ với hội viên Bạc và mọi đơn với hội viên Vàng hoặc đơn giao định kỳ). | 3.1, 7.1 |
+| **8** | Bao lâu thì tôi nhận được sữa đặt online? | Giao tiêu chuẩn mất 1–2 ngày làm việc tại Hà Nội và TP.HCM, 2–4 ngày ở tỉnh khác. Dịch vụ giao nhanh giao trong 4 giờ nếu đặt trước 17:00. | 3.1 |
+| **9** | Tôi có thể hủy hoặc đổi vị sữa sau khi đặt đơn không? | Được miễn phí hoàn toàn trước khi đơn chuyển sang trạng thái Đã đóng gói. | 2.4 |
+| **10** | Tôi có bao lâu để đổi trả sản phẩm sữa? | Trong vòng 14 ngày kể từ ngày nhận hàng, điều kiện hộp sữa còn nguyên vẹn, chưa mở nắp và còn hạn sử dụng tối thiểu 60 ngày. | 4.1 |
+| **11** | Hộp sữa đã cắm ống hút rồi có trả lại được không? | Không, vì lý do an toàn vệ sinh thực phẩm, trừ trường hợp phát hiện lỗi chất lượng sữa từ nhà sản xuất. | 4.2 |
+| **12** | Khi nào tôi nhận được tiền hoàn khi trả hàng? | Sau khi sản phẩm đạt kiểm tra: 1–3 ngày làm việc về ví điện tử, 3–5 ngày về tài khoản ngân hàng/COD, và 5–7 ngày về thẻ thanh toán. | 4.4 |
+| **13** | Quét mã QR bao bì có được tích điểm đổi quà không? | Có. Mỗi mã QR kích hoạt thành công tích ngay 2 đến 4 điểm KidClub (tùy hạng hội viên) bên cạnh điểm tích lũy từ hóa đơn mua hàng. | 7.1 |
+| **14** | Làm sao để in câu chuyện AI của bé thành sách giấy? | Phụ huynh dùng 500 điểm KidClub để đổi ấn phẩm sách truyện in tên riêng của bé, hoặc nhận miễn phí vào dịp sinh nhật bé nếu đạt hạng Vàng. | 7.1, 8.2 |
+| **15** | Làm sao để gặp nhân viên tư vấn trực tiếp? | Gõ chữ "nhân viên" trong khung chat với Vinabee hoặc gọi hotline 1900 636 979 từ 8:00 đến 21:00 hằng ngày. | 10.1 |
+Chỉ dùng thông tin trong SỔ TAY CHÍNH SÁCH KHÁCH HÀNG ở cuối hướng dẫn này
+ 
+
